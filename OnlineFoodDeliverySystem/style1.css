@@ -1,0 +1,34 @@
+.dropdown{
+    position:relative;
+}
+
+.dropdown-menu{
+    display:none;
+    position:absolute;
+    top:40px;
+    left:0;
+    background:white;
+    min-width:180px;
+    list-style:none;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    z-index:1000;
+}
+
+
+
+/* .dropdown-menu li a{
+    display:block;
+    padding:12px 20px;
+    color:#333;
+} */
+
+.dropdown-menu li a:hover{
+    background:#ff5722;
+    color:white;
+}
+
+.dropdown:hover .dropdown-menu{
+    display:block;
+}
+Ad
