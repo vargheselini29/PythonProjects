@@ -1,0 +1,207 @@
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color:white;
+        }
+
+        /* Header Section */
+
+        .header{
+            background-color:black;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin:0;
+        }
+        .nav {
+
+
+                text-align: left;
+                /*margin: 20px;*/
+                margin-right: 80px;
+
+
+                padding-left: 130px;
+            }
+        .nav a {
+
+
+
+                display: inline-block;
+                /*margin: 10px;*/
+                padding: 8px 15px;
+                background-color:grey;
+                color:white;
+                text-decoration: none;
+                /*border-radius: 5px;*/
+                /*margin-right: 480px;*/
+                }
+
+        .nav a:hover {
+                    background-color: black;
+                    color: white;
+}
+
+
+        /* Blog Container */
+        /*keep content centered on webpage*/
+
+        .container{
+
+            width: 80%;
+            margin: 30px auto;
+        }
+
+        /* Blog */
+
+        .blog{
+            background-color: white;
+                        padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 8px gray;
+        }
+        .auth-buttons{
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 10px;
+}
+.section{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.section h2{
+    color:#0077cc;
+    margin-bottom:10px;
+}
+
+.section form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:10px;
+}
+
+.section input,
+.section textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.section button{
+    padding:10px;
+    background:#0077cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.auth-buttons a{
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+        .auth-buttons a:hover{
+            background-color:#e65c00;
+        }
+.quiz-btn{
+    background-color: blue;
+    color: white;
+   border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.btn-group{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    align-items: center;
+}
+.read-btn{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.quiz-box{
+    background: white;
+        padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+
+}
+.question label{
+    color: black;
+        font-size: 18px;
+
+}
+/* .quiz-box span{
+    color: white;
+
+ } */
+.question h3{
+    color: black !important;
+}
+
+.question input{
+    margin-top: 10px;
+}
+.welcome{
+    color: white;
+    margin-right: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.quiz-btn:hover{
+    background-color: darkblue;
+}
+
+
+        /* Footer */
+
+        .footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+/* input[type="submit"] {
+            background-color:blue;
+
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+
+        }*/
+
+     /*   .read-btn{
+    background-color: blue;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}*/
+.read-btn:hover{
+    background-color: darkblue;
+}

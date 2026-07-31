@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+   <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+<div class="quiz-box">
+    <h1>CSS</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {% for q in questions %}
+
+        <div class="question">
+        <h3>{{ forloop.counter }}. {{ q.question }}</h3>
+            <label>
+            <input type="radio" name="{{ q.id }}" value="{{ q.option1 }}"><span> {{ q.option1 }}</span>
+            </label></br>
+            <label>
+            <input type="radio" name="{{ q.id }}" value="{{ q.option2 }}"> <span>{{ q.option2 }}</span>
+                </label>
+                <br>
+
+            <label><input type="radio" name="{{ q.id }}" value="{{ q.option3 }}"> <span>{{ q.option3 }}</span>
+                </label>
+            <br>
+
+         <label>  <input type="radio" name="{{ q.id }}" value="{{ q.option4 }}"> <span>{{ q.option4 }}</span>
+         </label><br>
+        </div>
+
+        {% endfor %}
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+</div>
+</body>
+</html>

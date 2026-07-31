@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SignUp</title>
+      <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+<div class="form-box">
+    <h2>Signup</h2>
+    {% if messages %}
+    {% for message in messages %}
+        <p class="message">{{ message }}</p>
+    {% endfor %}
+{% endif %}
+<!--The {% csrf_token %} tag is a Django templates tag used for protection against Cross-Site Request Forgery (CSRF) attacks. It generates a hidden input field with a unique, secret token that verifies form submissions originate from your site, preventing -->
+<!--  malicious external sites from performing actions on behalf of your authenticated users.-->
+    <form method="POST">
+        {% csrf_token %}
+              <input type="text" name="username" placeholder="Username" required>
+
+        <input type="password" name="password" placeholder="Password" required>
+
+        <button type="submit">signup</button>
+    </form>
+</div>
+
+
+</body>
+</html>

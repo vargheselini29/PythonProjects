@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+<div class="result-box">
+    <h1> Quiz Result</h1>
+
+    <h2>Your Score: {{ score }} / {{ total }}</h2>
+    <h3>{{ message }}</h3>
+
+
+<a href="{% url quiz_name %}">
+        <button>Try Again</button>
+    </a>
+    <a href="/Blog/">
+        <button>Back to homepage</button>
+    </a>
+</div>
+
+</body>
+</html>
+</body>
+</html>

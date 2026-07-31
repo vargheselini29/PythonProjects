@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+     <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+<div class="quiz-box">
+    <h1>HTML Quiz</h1>
+    <form method="POST">
+        <!--Protects the form from Cross-Site Request Forgery attacks.
+
+            Django requires this token in all POST forms.-->
+      {% csrf_token %}
+        <!--Loops through all quiz questions passed from the Django view.-->
+      {% for q in questions %}
+
+        <div class="question">
+        <h3>{{ forloop.counter }}. {{ q.question }}</h3><!--Display Question Number.It displays 1,2,3-->
+            <label>
+            <input type="radio" name="{{ q.id }}" value="{{ q.option1 }}"><span> {{ q.option1 }}</span>
+            </label><br>
+
+            <input type="radio" name="{{ q.id }}" value="{{ q.option2 }}"> {{ q.option2 }}
+
+
+
+            <label><input type="radio" name="{{ q.id }}" value="{{ q.option3 }}"> <span>{{ q.option3 }}</span>
+                </label>
+            <br>
+            <label>
+            <input type="radio" name="{{ q.id }}" value="{{ q.option4 }}"><span> {{ q.option4 }}</span>
+            </label>
+            <br>
+        </div>
+
+        {% endfor %}
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+
+
+  </div>
+</body>
+</html>
